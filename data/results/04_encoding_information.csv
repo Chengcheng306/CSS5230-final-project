@@ -1,0 +1,9 @@
+﻿变量,训练集类别数,参照类别,测试集未见类别人数
+gender2010,2,0,0
+urban2010,2,0,0
+hukou12,2,1,0
+father_education,8,1,0
+mother_education,7,1,0
+father_occupation,9,1,0
+mother_occupation,9,1,0
+education2010,8,1,0

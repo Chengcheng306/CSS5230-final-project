@@ -1,0 +1,6 @@
+numpy==1.26.4
+pandas==2.2.2
+pyreadstat==1.2.8
+scikit-learn==1.5.1
+jupyterlab
+ipykernel

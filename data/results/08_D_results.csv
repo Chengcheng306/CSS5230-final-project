@@ -1,0 +1,10 @@
+﻿Analysis,Algorithm,D
+Common_Hukou12,DecisionTree,-0.01859548482317841
+Common_Hukou12,LinearRegression,0.8308824662207908
+Common_Hukou12,RandomForest,0.6354799563797773
+Common_Hukou2010,DecisionTree,1.283032525842847
+Common_Hukou2010,LinearRegression,2.048348365680363
+Common_Hukou2010,RandomForest,1.509773336588692
+Main_Hukou12,DecisionTree,-0.03727268180404408
+Main_Hukou12,LinearRegression,0.8070162298016097
+Main_Hukou12,RandomForest,0.6138237752378863

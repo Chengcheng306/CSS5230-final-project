@@ -1,0 +1,8 @@
+﻿Algorithm,Feature_set,MAE
+Median,Constant,11.913377192982455
+LinearRegression,A,11.002034957409267
+LinearRegression,B,9.522411921240659
+DecisionTree,A,11.308611313398247
+RandomForest,A,10.970864790721794
+DecisionTree,B,9.445937992746655
+RandomForest,B,9.594267691822264
